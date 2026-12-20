@@ -1,0 +1,22 @@
+{
+  "name": "ai-wrapped-cli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "One picture of your year with AI, from your ChatGPT, Claude or Gemini export, made on your own computer.",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node cli.mjs",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.1",
+    "playwright": "^1.65.2"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+# your own exports and pictures stay out of git
+*.png
+*.zip
+/*.json
+!/package.json
+!/package-lock.json
+my-*-with-ai/
+export*/

@@ -1,0 +1,1837 @@
+[
+ {
+  "title": "SQL join basics",
+  "create_time": 1770109200,
+  "update_time": 1770109520,
+  "mapping": {
+   "n1": {
+    "id": "n1",
+    "message": null,
+    "parent": null,
+    "children": [
+     "n2"
+    ]
+   },
+   "n2": {
+    "id": "n2",
+    "message": {
+     "id": "m1",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1770109200,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "I'm new to SQL and want to learn the basics. How do I join two tables?"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n1",
+    "children": [
+     "n3"
+    ]
+   },
+   "n3": {
+    "id": "n3",
+    "message": {
+     "id": "m2",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1770109220,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Here is an inner join:\n```sql\nSELECT a.id, b.total FROM accounts a JOIN orders b ON b.account_id = a.id;\n```"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n2",
+    "children": [
+     "n4"
+    ]
+   },
+   "n4": {
+    "id": "n4",
+    "message": {
+     "id": "m3",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1770109380,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Can you show a LEFT JOIN instead?"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n3",
+    "children": [
+     "n5"
+    ]
+   },
+   "n5": {
+    "id": "n5",
+    "message": {
+     "id": "m4",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1770109400,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "```sql\nSELECT a.id, b.total FROM accounts a JOIN orders b ON b.account_id = a.id;\n```"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n4",
+    "children": [
+     "n6"
+    ]
+   },
+   "n6": {
+    "id": "n6",
+    "message": {
+     "id": "m5",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1770109500,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Make it shorter"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n5",
+    "children": [
+     "n7"
+    ]
+   },
+   "n7": {
+    "id": "n7",
+    "message": {
+     "id": "m6",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1770109520,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "```sql\nSELECT a.id, b.total FROM accounts a JOIN orders b ON b.account_id = a.id;\n```"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "o3",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n6",
+    "children": []
+   }
+  },
+  "moderation_results": [],
+  "current_node": "n7",
+  "plugin_ids": null,
+  "conversation_id": "c7",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "is_archived": false,
+  "safe_urls": [],
+  "default_model_slug": "auto",
+  "id": "c7"
+ },
+ {
+  "title": "Monthly signups report",
+  "create_time": 1773151200,
+  "update_time": 1773151770,
+  "mapping": {
+   "n8": {
+    "id": "n8",
+    "message": null,
+    "parent": null,
+    "children": [
+     "n9"
+    ]
+   },
+   "n9": {
+    "id": "n9",
+    "message": {
+     "id": "m8",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1773151200,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Write a SQL query that counts signups per month from the users table"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n8",
+    "children": [
+     "n10"
+    ]
+   },
+   "n10": {
+    "id": "n10",
+    "message": {
+     "id": "m9",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1773151230,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "```sql\nSELECT a.id, b.total FROM accounts a JOIN orders b ON b.account_id = a.id;\n```"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n9",
+    "children": [
+     "n11"
+    ]
+   },
+   "n11": {
+    "id": "n11",
+    "message": {
+     "id": "m10",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1773151440,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Now split it by country in the SQL"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n10",
+    "children": [
+     "n12"
+    ]
+   },
+   "n12": {
+    "id": "n12",
+    "message": {
+     "id": "m11",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1773151470,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "```sql\nSELECT a.id, b.total FROM accounts a JOIN orders b ON b.account_id = a.id;\n```"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n11",
+    "children": [
+     "n13"
+    ]
+   },
+   "n13": {
+    "id": "n13",
+    "message": {
+     "id": "m12",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1773151740,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Add a running total to the query"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n12",
+    "children": [
+     "n14"
+    ]
+   },
+   "n14": {
+    "id": "n14",
+    "message": {
+     "id": "m13",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1773151770,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "```sql\nSELECT a.id, b.total FROM accounts a JOIN orders b ON b.account_id = a.id;\n```"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n13",
+    "children": []
+   }
+  },
+  "moderation_results": [],
+  "current_node": "n14",
+  "plugin_ids": null,
+  "conversation_id": "c14",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "is_archived": false,
+  "safe_urls": [],
+  "default_model_slug": "auto",
+  "id": "c14"
+ },
+ {
+  "title": "Revenue dashboard query",
+  "create_time": 1778574600,
+  "update_time": 1778575230,
+  "mapping": {
+   "n15": {
+    "id": "n15",
+    "message": null,
+    "parent": null,
+    "children": [
+     "n16"
+    ]
+   },
+   "n16": {
+    "id": "n16",
+    "message": {
+     "id": "m15",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1778574600,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Practice question: what is a window function in SQL?"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n15",
+    "children": [
+     "n17"
+    ]
+   },
+   "n17": {
+    "id": "n17",
+    "message": {
+     "id": "m16",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1778574630,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "```sql\nSELECT a.id, b.total FROM accounts a JOIN orders b ON b.account_id = a.id;\n```"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n16",
+    "children": [
+     "n18"
+    ]
+   },
+   "n18": {
+    "id": "n18",
+    "message": {
+     "id": "m17",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1778574840,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Use it for a weekly revenue dashboard"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n17",
+    "children": [
+     "n19"
+    ]
+   },
+   "n19": {
+    "id": "n19",
+    "message": {
+     "id": "m18",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1778574870,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "```sql\nSELECT a.id, b.total FROM accounts a JOIN orders b ON b.account_id = a.id;\n```"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n18",
+    "children": [
+     "n20"
+    ]
+   },
+   "n20": {
+    "id": "n20",
+    "message": {
+     "id": "m19",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1778575200,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "make it shorter please"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n19",
+    "children": [
+     "n21"
+    ]
+   },
+   "n21": {
+    "id": "n21",
+    "message": {
+     "id": "m20",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1778575230,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "```sql\nSELECT a.id, b.total FROM accounts a JOIN orders b ON b.account_id = a.id;\n```"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n20",
+    "children": []
+   }
+  },
+  "moderation_results": [],
+  "current_node": "n21",
+  "plugin_ids": null,
+  "conversation_id": "c21",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "is_archived": false,
+  "safe_urls": [],
+  "default_model_slug": "auto",
+  "id": "c21"
+ },
+ {
+  "title": "Basil and mint",
+  "create_time": 1776708000,
+  "update_time": 1776708020,
+  "mapping": {
+   "n22": {
+    "id": "n22",
+    "message": null,
+    "parent": null,
+    "children": [
+     "n23"
+    ]
+   },
+   "n23": {
+    "id": "n23",
+    "message": {
+     "id": "m22",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1776708000,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Can basil live with mint?"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n22",
+    "children": [
+     "n24"
+    ]
+   },
+   "n24": {
+    "id": "n24",
+    "message": {
+     "id": "m23",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1776708020,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "They can share a garden bed, but mint spreads fast. Give it its own pot."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n23",
+    "children": []
+   }
+  },
+  "moderation_results": [],
+  "current_node": "n24",
+  "plugin_ids": null,
+  "conversation_id": "c24",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "is_archived": false,
+  "safe_urls": [],
+  "default_model_slug": "auto",
+  "id": "c24"
+ },
+ {
+  "title": "Basil question",
+  "create_time": 1776794400,
+  "update_time": 1776794420,
+  "mapping": {
+   "n25": {
+    "id": "n25",
+    "message": null,
+    "parent": null,
+    "children": [
+     "n26"
+    ]
+   },
+   "n26": {
+    "id": "n26",
+    "message": {
+     "id": "m25",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1776794400,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Can Anna eat basil leaves?"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n25",
+    "children": [
+     "n27"
+    ]
+   },
+   "n27": {
+    "id": "n27",
+    "message": {
+     "id": "m26",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1776794420,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "A few leaves are fine for most pets."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n26",
+    "children": []
+   }
+  },
+  "moderation_results": [],
+  "current_node": "n27",
+  "plugin_ids": null,
+  "conversation_id": "c27",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "is_archived": false,
+  "safe_urls": [],
+  "default_model_slug": "auto",
+  "id": "c27"
+ },
+ {
+  "title": "Launch email draft",
+  "create_time": 1780308000,
+  "update_time": 1780308380,
+  "mapping": {
+   "n28": {
+    "id": "n28",
+    "message": null,
+    "parent": null,
+    "children": [
+     "n29"
+    ]
+   },
+   "n29": {
+    "id": "n29",
+    "message": {
+     "id": "m28",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1780308000,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Write a launch email for our new reporting feature"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n28",
+    "children": [
+     "n30"
+    ]
+   },
+   "n30": {
+    "id": "n30",
+    "message": {
+     "id": "m29",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1780308030,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Subject: Your reports, now weekly..."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n29",
+    "children": [
+     "n31"
+    ]
+   },
+   "n31": {
+    "id": "n31",
+    "message": {
+     "id": "m30",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1780308180,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Make it shorter."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n30",
+    "children": [
+     "n32"
+    ]
+   },
+   "n32": {
+    "id": "n32",
+    "message": {
+     "id": "m31",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1780308200,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Subject: Weekly reports are here..."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n31",
+    "children": [
+     "n33"
+    ]
+   },
+   "n33": {
+    "id": "n33",
+    "message": {
+     "id": "m32",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1780308360,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Make it warmer"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n32",
+    "children": [
+     "n34"
+    ]
+   },
+   "n34": {
+    "id": "n34",
+    "message": {
+     "id": "m33",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1780308380,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Subject: We built this for you..."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n33",
+    "children": []
+   }
+  },
+  "moderation_results": [],
+  "current_node": "n34",
+  "plugin_ids": null,
+  "conversation_id": "c34",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "is_archived": false,
+  "safe_urls": [],
+  "default_model_slug": "auto",
+  "id": "c34"
+ },
+ {
+  "title": "Landing page headline",
+  "create_time": 1781521200,
+  "update_time": 1781521340,
+  "mapping": {
+   "n35": {
+    "id": "n35",
+    "message": null,
+    "parent": null,
+    "children": [
+     "n36"
+    ]
+   },
+   "n36": {
+    "id": "n36",
+    "message": {
+     "id": "m35",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1781521200,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Give me five headlines for a landing page about weekly reports"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n35",
+    "children": [
+     "n37"
+    ]
+   },
+   "n37": {
+    "id": "n37",
+    "message": {
+     "id": "m36",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1781521220,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "1. Reports that write themselves..."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n36",
+    "children": [
+     "n38"
+    ]
+   },
+   "n38": {
+    "id": "n38",
+    "message": {
+     "id": "m37",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1781521320,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Make it shorter"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n37",
+    "children": [
+     "n39"
+    ]
+   },
+   "n39": {
+    "id": "n39",
+    "message": {
+     "id": "m38",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1781521340,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Reports, weekly."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n38",
+    "children": []
+   }
+  },
+  "moderation_results": [],
+  "current_node": "n39",
+  "plugin_ids": null,
+  "conversation_id": "c39",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "is_archived": false,
+  "safe_urls": [],
+  "default_model_slug": "auto",
+  "id": "c39"
+ },
+ {
+  "title": "Sourdough starter",
+  "create_time": 1782889200,
+  "update_time": 1783623630,
+  "mapping": {
+   "n40": {
+    "id": "n40",
+    "message": null,
+    "parent": null,
+    "children": [
+     "n41"
+    ]
+   },
+   "n41": {
+    "id": "n41",
+    "message": {
+     "id": "m40",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1782889200,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "How do I keep a sourdough starter alive?"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n40",
+    "children": [
+     "n42"
+    ]
+   },
+   "n42": {
+    "id": "n42",
+    "message": {
+     "id": "m41",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1782889230,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Feed it once a day at room temperature..."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n41",
+    "children": [
+     "n43"
+    ]
+   },
+   "n43": {
+    "id": "n43",
+    "message": {
+     "id": "m42",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1783148400,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "It smells like nail polish, is that bad?"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n42",
+    "children": [
+     "n44"
+    ]
+   },
+   "n44": {
+    "id": "n44",
+    "message": {
+     "id": "m43",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1783148430,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "That is hunger. Feed it more often."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n43",
+    "children": [
+     "n45"
+    ]
+   },
+   "n45": {
+    "id": "n45",
+    "message": {
+     "id": "m44",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1783623600,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "First loaf came out flat. What went wrong?"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n44",
+    "children": [
+     "n46"
+    ]
+   },
+   "n46": {
+    "id": "n46",
+    "message": {
+     "id": "m45",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1783623630,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Probably underproofed..."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n45",
+    "children": []
+   }
+  },
+  "moderation_results": [],
+  "current_node": "n46",
+  "plugin_ids": null,
+  "conversation_id": "c46",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "is_archived": false,
+  "safe_urls": [],
+  "default_model_slug": "auto",
+  "id": "c46"
+ },
+ {
+  "title": "Knee pain after running",
+  "create_time": 1785650400,
+  "update_time": 1785650730,
+  "mapping": {
+   "n47": {
+    "id": "n47",
+    "message": null,
+    "parent": null,
+    "children": [
+     "n48"
+    ]
+   },
+   "n48": {
+    "id": "n48",
+    "message": {
+     "id": "m47",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1785650400,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Why does my knee hurt after running?"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n47",
+    "children": [
+     "n49"
+    ]
+   },
+   "n49": {
+    "id": "n49",
+    "message": {
+     "id": "m48",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1785650430,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Common reasons are..."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n48",
+    "children": [
+     "n50"
+    ]
+   },
+   "n50": {
+    "id": "n50",
+    "message": {
+     "id": "m49",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1785650700,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Is the pain worse on stairs normal?"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n49",
+    "children": [
+     "n51"
+    ]
+   },
+   "n51": {
+    "id": "n51",
+    "message": {
+     "id": "m50",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1785650730,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "It can be..."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n50",
+    "children": []
+   }
+  },
+  "moderation_results": [],
+  "current_node": "n51",
+  "plugin_ids": null,
+  "conversation_id": "c51",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "is_archived": false,
+  "safe_urls": [],
+  "default_model_slug": "auto",
+  "id": "c51"
+ },
+ {
+  "title": "Old Excel formulas",
+  "create_time": 1762765200,
+  "update_time": 1762765230,
+  "mapping": {
+   "n52": {
+    "id": "n52",
+    "message": null,
+    "parent": null,
+    "children": [
+     "n53"
+    ]
+   },
+   "n53": {
+    "id": "n53",
+    "message": {
+     "id": "m52",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1762765200,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "how do I use vlookup in excel"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n52",
+    "children": [
+     "n54"
+    ]
+   },
+   "n54": {
+    "id": "n54",
+    "message": {
+     "id": "m53",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1762765230,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Use =VLOOKUP(...)"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n53",
+    "children": []
+   }
+  },
+  "moderation_results": [],
+  "current_node": "n54",
+  "plugin_ids": null,
+  "conversation_id": "c54",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "is_archived": false,
+  "safe_urls": [],
+  "default_model_slug": "auto",
+  "id": "c54"
+ },
+ {
+  "title": "Wedding toast ideas",
+  "create_time": 1788638400,
+  "update_time": 1788638670,
+  "mapping": {
+   "n55": {
+    "id": "n55",
+    "message": null,
+    "parent": null,
+    "children": [
+     "n56",
+     "n57"
+    ]
+   },
+   "n56": {
+    "id": "n56",
+    "message": {
+     "id": "m55",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1788638400,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Write a wedding toast"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n55",
+    "children": []
+   },
+   "n57": {
+    "id": "n57",
+    "message": {
+     "id": "m56",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1788638400,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Write a short wedding toast for my sister, warm and funny"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n55",
+    "children": [
+     "n58"
+    ]
+   },
+   "n58": {
+    "id": "n58",
+    "message": {
+     "id": "m57",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1788638430,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Good evening everyone..."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n57",
+    "children": [
+     "n59"
+    ]
+   },
+   "n59": {
+    "id": "n59",
+    "message": {
+     "id": "m58",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1788638640,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Make it warmer"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n58",
+    "children": [
+     "n60"
+    ]
+   },
+   "n60": {
+    "id": "n60",
+    "message": {
+     "id": "m59",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1788638670,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Good evening, everyone..."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n59",
+    "children": []
+   }
+  },
+  "moderation_results": [],
+  "current_node": "n60",
+  "plugin_ids": null,
+  "conversation_id": "c60",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "is_archived": false,
+  "safe_urls": [],
+  "default_model_slug": "auto",
+  "id": "c60"
+ },
+ {
+  "title": "New chat",
+  "create_time": 1791619200,
+  "update_time": 1791619230,
+  "mapping": {
+   "n61": {
+    "id": "n61",
+    "message": null,
+    "parent": null,
+    "children": [
+     "n62"
+    ]
+   },
+   "n62": {
+    "id": "n62",
+    "message": {
+     "id": "m61",
+     "author": {
+      "role": "system",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": null,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       ""
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {
+      "is_visually_hidden_from_conversation": true
+     },
+     "recipient": "all"
+    },
+    "parent": "n61",
+    "children": [
+     "n63"
+    ]
+   },
+   "n63": {
+    "id": "n63",
+    "message": {
+     "id": "m62",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1791619200,
+     "update_time": null,
+     "content": {
+      "content_type": "user_editable_context",
+      "user_profile": "I run a small team.",
+      "user_instructions": "Be brief."
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n62",
+    "children": [
+     "n64"
+    ]
+   },
+   "n64": {
+    "id": "n64",
+    "message": {
+     "id": "m63",
+     "author": {
+      "role": "user",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1791619205,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Why do cats knock things off tables?"
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": false,
+     "weight": 1,
+     "metadata": {},
+     "recipient": "all"
+    },
+    "parent": "n63",
+    "children": [
+     "n65"
+    ]
+   },
+   "n65": {
+    "id": "n65",
+    "message": {
+     "id": "m64",
+     "author": {
+      "role": "assistant",
+      "name": null,
+      "metadata": {}
+     },
+     "create_time": 1791619230,
+     "update_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Curiosity, play and attention."
+      ]
+     },
+     "status": "finished_successfully",
+     "end_turn": true,
+     "weight": 1,
+     "metadata": {
+      "model_slug": "gpt-4o",
+      "default_model_slug": "auto"
+     },
+     "recipient": "all"
+    },
+    "parent": "n64",
+    "children": []
+   }
+  },
+  "moderation_results": [],
+  "current_node": "n65",
+  "plugin_ids": null,
+  "conversation_id": "c65",
+  "conversation_template_id": null,
+  "gizmo_id": null,
+  "is_archived": false,
+  "safe_urls": [],
+  "default_model_slug": "auto",
+  "id": "c65"
+ }
+]

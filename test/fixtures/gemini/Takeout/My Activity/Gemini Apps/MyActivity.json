@@ -1,0 +1,114 @@
+[
+ {
+  "header": "Gemini Apps",
+  "title": "Prompted How do you say thank you in Italian?",
+  "time": "2026-10-02T07:32:00.000Z",
+  "products": [
+   "Gemini Apps"
+  ],
+  "activityControls": [
+   "Gemini Apps Activity"
+  ],
+  "safeHtmlItem": [
+   {
+    "html": "<p>Sure.</p>"
+   }
+  ]
+ },
+ {
+  "header": "Gemini Apps",
+  "title": "Prompted Translate 'good morning' into Italian",
+  "time": "2026-10-02T07:30:00.000Z",
+  "products": [
+   "Gemini Apps"
+  ],
+  "activityControls": [
+   "Gemini Apps Activity"
+  ],
+  "safeHtmlItem": [
+   {
+    "html": "<p>Sure.</p>"
+   }
+  ]
+ },
+ {
+  "header": "Gemini Apps",
+  "title": "Prompted Why is the sky blue?",
+  "time": "2026-05-20T18:00:00.000Z",
+  "products": [
+   "Gemini Apps"
+  ],
+  "activityControls": [
+   "Gemini Apps Activity"
+  ],
+  "safeHtmlItem": [
+   {
+    "html": "<p>Sure.</p>"
+   }
+  ]
+ },
+ {
+  "header": "Gemini Apps",
+  "title": "Used an Assistant feature",
+  "time": "2026-03-03T09:20:00.000Z",
+  "products": [
+   "Gemini Apps"
+  ],
+  "activityControls": [
+   "Gemini Apps Activity"
+  ],
+  "safeHtmlItem": [
+   {
+    "html": "<p>Sure.</p>"
+   }
+  ]
+ },
+ {
+  "header": "Gemini Apps",
+  "title": "Prompted Cheap places to eat near the old town on the trip",
+  "time": "2026-03-03T09:12:00.789Z",
+  "products": [
+   "Gemini Apps"
+  ],
+  "activityControls": [
+   "Gemini Apps Activity"
+  ],
+  "safeHtmlItem": [
+   {
+    "html": "<p>Sure.</p>"
+   }
+  ]
+ },
+ {
+  "header": "Gemini Apps",
+  "title": "Prompted What should I pack for a trip to Lisbon in March?",
+  "time": "2026-03-03T09:05:00.456Z",
+  "products": [
+   "Gemini Apps"
+  ],
+  "activityControls": [
+   "Gemini Apps Activity"
+  ],
+  "safeHtmlItem": [
+   {
+    "html": "<p>Sure.</p>"
+   }
+  ]
+ },
+ {
+  "header": "Gemini Apps",
+  "title": "Prompted Plan a long weekend trip to Lisbon in March",
+  "time": "2026-03-03T09:00:00.123Z",
+  "products": [
+   "Gemini Apps"
+  ],
+  "activityControls": [
+   "Gemini Apps Activity"
+  ],
+  "safeHtmlItem": [
+   {
+    "html": "<p>Sure.</p>"
+   }
+  ]
+ }
+]

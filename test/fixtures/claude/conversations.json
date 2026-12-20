@@ -1,0 +1,525 @@
+[
+ {
+  "uuid": "c5",
+  "name": "Pricing page analysis",
+  "summary": "",
+  "created_at": "2026-02-14T10:00:00.000000Z",
+  "updated_at": "2026-02-14T10:06:40.000000Z",
+  "account": {
+   "uuid": "a1"
+  },
+  "chat_messages": [
+   {
+    "uuid": "m1",
+    "text": "Here is our pricing table. Compare the three tiers and tell me where the pricing leaves money on the table.",
+    "content": [
+     {
+      "type": "text",
+      "text": "Here is our pricing table. Compare the three tiers and tell me where the pricing leaves money on the table.",
+      "start_timestamp": "2026-02-14T10:00:00.000000Z",
+      "stop_timestamp": "2026-02-14T10:00:00.000000Z",
+      "citations": []
+     }
+    ],
+    "sender": "human",
+    "created_at": "2026-02-14T10:00:00.000000Z",
+    "updated_at": "2026-02-14T10:00:00.000000Z",
+    "attachments": [],
+    "files": [
+     {
+      "file_name": "tiers.csv"
+     }
+    ]
+   },
+   {
+    "uuid": "m2",
+    "text": "The middle tier does most of the work...",
+    "content": [
+     {
+      "type": "text",
+      "text": "The middle tier does most of the work...",
+      "start_timestamp": "2026-02-14T10:00:40.000000Z",
+      "stop_timestamp": "2026-02-14T10:00:40.000000Z",
+      "citations": []
+     }
+    ],
+    "sender": "assistant",
+    "created_at": "2026-02-14T10:00:40.000000Z",
+    "updated_at": "2026-02-14T10:00:40.000000Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m3",
+    "text": "What would a usage-based pricing tier look like?",
+    "content": [
+     {
+      "type": "text",
+      "text": "What would a usage-based pricing tier look like?",
+      "start_timestamp": "2026-02-14T10:06:00.000000Z",
+      "stop_timestamp": "2026-02-14T10:06:00.000000Z",
+      "citations": []
+     }
+    ],
+    "sender": "human",
+    "created_at": "2026-02-14T10:06:00.000000Z",
+    "updated_at": "2026-02-14T10:06:00.000000Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m4",
+    "text": "Two options...",
+    "content": [
+     {
+      "type": "text",
+      "text": "Two options...",
+      "start_timestamp": "2026-02-14T10:06:40.000000Z",
+      "stop_timestamp": "2026-02-14T10:06:40.000000Z",
+      "citations": []
+     }
+    ],
+    "sender": "assistant",
+    "created_at": "2026-02-14T10:06:40.000000Z",
+    "updated_at": "2026-02-14T10:06:40.000000Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ },
+ {
+  "uuid": "c14",
+  "name": "Pricing tiers for the new plan",
+  "summary": "",
+  "created_at": "2026-03-02T09:00:00Z",
+  "updated_at": "2026-03-02T09:12:30Z",
+  "account": {
+   "uuid": "a1"
+  },
+  "chat_messages": [
+   {
+    "uuid": "m6",
+    "text": "Draft the pricing for a team plan between our two tiers",
+    "content": [
+     {
+      "type": "text",
+      "text": "Draft the pricing for a team plan between our two tiers",
+      "start_timestamp": "2026-03-02T09:00:00Z",
+      "stop_timestamp": "2026-03-02T09:00:00Z",
+      "citations": []
+     }
+    ],
+    "sender": "human",
+    "created_at": "2026-03-02T09:00:00Z",
+    "updated_at": "2026-03-02T09:00:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m7",
+    "text": "A team plan at...",
+    "content": [
+     {
+      "type": "text",
+      "text": "A team plan at...",
+      "start_timestamp": "2026-03-02T09:00:30Z",
+      "stop_timestamp": "2026-03-02T09:00:30Z",
+      "citations": []
+     }
+    ],
+    "sender": "assistant",
+    "created_at": "2026-03-02T09:00:30Z",
+    "updated_at": "2026-03-02T09:00:30Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m8",
+    "text": "Review the positioning against the competitor pricing pages",
+    "content": [
+     {
+      "type": "text",
+      "text": "Review the positioning against the competitor pricing pages",
+      "start_timestamp": "2026-03-02T09:05:00Z",
+      "stop_timestamp": "2026-03-02T09:05:00Z",
+      "citations": []
+     }
+    ],
+    "sender": "human",
+    "created_at": "2026-03-02T09:05:00Z",
+    "updated_at": "2026-03-02T09:05:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m9",
+    "text": "Against them...",
+    "content": [
+     {
+      "type": "text",
+      "text": "Against them...",
+      "start_timestamp": "2026-03-02T09:05:30Z",
+      "stop_timestamp": "2026-03-02T09:05:30Z",
+      "citations": []
+     }
+    ],
+    "sender": "assistant",
+    "created_at": "2026-03-02T09:05:30Z",
+    "updated_at": "2026-03-02T09:05:30Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m10",
+    "text": "Analyze the pros and cons of a free tier",
+    "content": [
+     {
+      "type": "text",
+      "text": "Analyze the pros and cons of a free tier",
+      "start_timestamp": "2026-03-02T09:10:00Z",
+      "stop_timestamp": "2026-03-02T09:10:00Z",
+      "citations": []
+     }
+    ],
+    "sender": "human",
+    "created_at": "2026-03-02T09:10:00Z",
+    "updated_at": "2026-03-02T09:10:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m11",
+    "text": "Pros...",
+    "content": [
+     {
+      "type": "text",
+      "text": "Pros...",
+      "start_timestamp": "2026-03-02T09:10:30Z",
+      "stop_timestamp": "2026-03-02T09:10:30Z",
+      "citations": []
+     }
+    ],
+    "sender": "assistant",
+    "created_at": "2026-03-02T09:10:30Z",
+    "updated_at": "2026-03-02T09:10:30Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m12",
+    "text": "Make it shorter",
+    "content": [
+     {
+      "type": "text",
+      "text": "Make it shorter",
+      "start_timestamp": "2026-03-02T09:12:00Z",
+      "stop_timestamp": "2026-03-02T09:12:00Z",
+      "citations": []
+     }
+    ],
+    "sender": "human",
+    "created_at": "2026-03-02T09:12:00Z",
+    "updated_at": "2026-03-02T09:12:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m13",
+    "text": "Shorter...",
+    "content": [
+     {
+      "type": "text",
+      "text": "Shorter...",
+      "start_timestamp": "2026-03-02T09:12:30Z",
+      "stop_timestamp": "2026-03-02T09:12:30Z",
+      "citations": []
+     }
+    ],
+    "sender": "assistant",
+    "created_at": "2026-03-02T09:12:30Z",
+    "updated_at": "2026-03-02T09:12:30Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ },
+ {
+  "uuid": "c22",
+  "name": "Signup form component",
+  "summary": "",
+  "created_at": "2026-04-08T13:00:00Z",
+  "updated_at": "2026-04-08T13:08:30Z",
+  "account": {
+   "uuid": "a1"
+  },
+  "chat_messages": [
+   {
+    "uuid": "m15",
+    "text": "Build a React signup form with email and password",
+    "content": [
+     {
+      "type": "text",
+      "text": "Build a React signup form with email and password",
+      "start_timestamp": "2026-04-08T13:00:00Z",
+      "stop_timestamp": "2026-04-08T13:00:00Z",
+      "citations": []
+     }
+    ],
+    "sender": "human",
+    "created_at": "2026-04-08T13:00:00Z",
+    "updated_at": "2026-04-08T13:00:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m16",
+    "text": "Here it is.",
+    "content": [
+     {
+      "type": "text",
+      "text": "Here it is."
+     },
+     {
+      "type": "tool_use",
+      "name": "artifacts",
+      "input": {
+       "type": "application/vnd.ant.react",
+       "content": "export default function Form() {}"
+      }
+     }
+    ],
+    "sender": "assistant",
+    "created_at": "2026-04-08T13:00:30Z",
+    "updated_at": "2026-04-08T13:00:30Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m17",
+    "text": "",
+    "content": [
+     {
+      "type": "tool_result",
+      "name": "artifacts",
+      "content": [
+       {
+        "type": "text",
+        "text": "OK"
+       }
+      ],
+      "is_error": false
+     }
+    ],
+    "sender": "human",
+    "created_at": "2026-04-08T13:00:31Z",
+    "updated_at": "2026-04-08T13:00:31Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m18",
+    "text": "Add a show password button to the React form",
+    "content": [
+     {
+      "type": "text",
+      "text": "Add a show password button to the React form",
+      "start_timestamp": "2026-04-08T13:04:00Z",
+      "stop_timestamp": "2026-04-08T13:04:00Z",
+      "citations": []
+     }
+    ],
+    "sender": "human",
+    "created_at": "2026-04-08T13:04:00Z",
+    "updated_at": "2026-04-08T13:04:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m19",
+    "text": "```jsx\n<button>Show</button>\n```",
+    "content": [
+     {
+      "type": "text",
+      "text": "```jsx\n<button>Show</button>\n```",
+      "start_timestamp": "2026-04-08T13:04:30Z",
+      "stop_timestamp": "2026-04-08T13:04:30Z",
+      "citations": []
+     }
+    ],
+    "sender": "assistant",
+    "created_at": "2026-04-08T13:04:30Z",
+    "updated_at": "2026-04-08T13:04:30Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m20",
+    "text": "Now validate the email in the component",
+    "content": [
+     {
+      "type": "text",
+      "text": "Now validate the email in the component",
+      "start_timestamp": "2026-04-08T13:08:00Z",
+      "stop_timestamp": "2026-04-08T13:08:00Z",
+      "citations": []
+     }
+    ],
+    "sender": "human",
+    "created_at": "2026-04-08T13:08:00Z",
+    "updated_at": "2026-04-08T13:08:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m21",
+    "text": "```jsx\nconst ok = /@/.test(email)\n```",
+    "content": [
+     {
+      "type": "text",
+      "text": "```jsx\nconst ok = /@/.test(email)\n```",
+      "start_timestamp": "2026-04-08T13:08:30Z",
+      "stop_timestamp": "2026-04-08T13:08:30Z",
+      "citations": []
+     }
+    ],
+    "sender": "assistant",
+    "created_at": "2026-04-08T13:08:30Z",
+    "updated_at": "2026-04-08T13:08:30Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ },
+ {
+  "uuid": "c25",
+  "name": "Python basics",
+  "summary": "",
+  "created_at": "2025-09-01T19:00:00Z",
+  "updated_at": "2025-09-01T19:00:30Z",
+  "account": {
+   "uuid": "a1"
+  },
+  "chat_messages": [
+   {
+    "uuid": "m23",
+    "text": "I want to learn Python from scratch, where do I start?",
+    "content": [
+     {
+      "type": "text",
+      "text": "I want to learn Python from scratch, where do I start?",
+      "start_timestamp": "2025-09-01T19:00:00Z",
+      "stop_timestamp": "2025-09-01T19:00:00Z",
+      "citations": []
+     }
+    ],
+    "sender": "human",
+    "created_at": "2025-09-01T19:00:00Z",
+    "updated_at": "2025-09-01T19:00:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m24",
+    "text": "Start with...",
+    "content": [
+     {
+      "type": "text",
+      "text": "Start with...",
+      "start_timestamp": "2025-09-01T19:00:30Z",
+      "stop_timestamp": "2025-09-01T19:00:30Z",
+      "citations": []
+     }
+    ],
+    "sender": "assistant",
+    "created_at": "2025-09-01T19:00:30Z",
+    "updated_at": "2025-09-01T19:00:30Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ },
+ {
+  "uuid": "c30",
+  "name": "Newsletter intro",
+  "summary": "",
+  "created_at": "2026-05-04T08:00:00Z",
+  "updated_at": "2026-05-04T08:03:30Z",
+  "account": {
+   "uuid": "a1"
+  },
+  "chat_messages": [
+   {
+    "uuid": "m26",
+    "text": "Write the intro for our May newsletter about the reporting launch",
+    "content": [
+     {
+      "type": "text",
+      "text": "Write the intro for our May newsletter about the reporting launch",
+      "start_timestamp": "2026-05-04T08:00:00Z",
+      "stop_timestamp": "2026-05-04T08:00:00Z",
+      "citations": []
+     }
+    ],
+    "sender": "human",
+    "created_at": "2026-05-04T08:00:00Z",
+    "updated_at": "2026-05-04T08:00:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m27",
+    "text": "This month...",
+    "content": [
+     {
+      "type": "text",
+      "text": "This month...",
+      "start_timestamp": "2026-05-04T08:00:30Z",
+      "stop_timestamp": "2026-05-04T08:00:30Z",
+      "citations": []
+     }
+    ],
+    "sender": "assistant",
+    "created_at": "2026-05-04T08:00:30Z",
+    "updated_at": "2026-05-04T08:00:30Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m28",
+    "text": "Make it shorter",
+    "content": [
+     {
+      "type": "text",
+      "text": "Make it shorter",
+      "start_timestamp": "2026-05-04T08:03:00Z",
+      "stop_timestamp": "2026-05-04T08:03:00Z",
+      "citations": []
+     }
+    ],
+    "sender": "human",
+    "created_at": "2026-05-04T08:03:00Z",
+    "updated_at": "2026-05-04T08:03:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "m29",
+    "text": "In May...",
+    "content": [
+     {
+      "type": "text",
+      "text": "In May...",
+      "start_timestamp": "2026-05-04T08:03:30Z",
+      "stop_timestamp": "2026-05-04T08:03:30Z",
+      "citations": []
+     }
+    ],
+    "sender": "assistant",
+    "created_at": "2026-05-04T08:03:30Z",
+    "updated_at": "2026-05-04T08:03:30Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ }
+]
